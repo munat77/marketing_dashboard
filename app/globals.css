@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Quick Links improvements */
+.quick-links a {
+	transition: color .15s ease, background-color .15s ease;
+}
+.quick-links a:focus {
+	outline: none;
+	box-shadow: 0 0 0 3px rgba(99,102,241,0.12);
+	border-radius: 4px;
+}
+
+/* Make text selection less intrusive */
+.quick-links ::selection {
+	background: rgba(59,130,246,0.15);
+}
+
+/* Prevent accidental text selection while clicking links (keeps selectable for accessibility) */
+.quick-links a { -webkit-user-select: text; user-select: text; }
